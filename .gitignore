@@ -1,1 +1,14 @@
+# Virtual environment
 handenv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE / Editor
+.vscode/
+.idea/
+
+# MacOS
+.DS_Store
